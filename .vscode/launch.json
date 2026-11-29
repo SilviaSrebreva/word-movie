@@ -1,0 +1,20 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Preview (preview.png)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/make_word_movie.py",
+      "args": ["--preview"],
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "Render all frames",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/make_word_movie.py",
+      "console": "integratedTerminal"
+    }
+  ]
+}
